@@ -23,6 +23,8 @@ SOURCES = {
                        "docs/assets/screenshots/heute-dark-desktop.png"),
     "steuerzentrale": ("steuerzentrale", "docs/assets/screenshots/uebersicht-hell.webp",
                        "docs/assets/screenshots/uebersicht-dunkel.webp"),
+    "abgeholt":       ("abgeholt", "docs/assets/screenshots/rechnungen-hell.png",
+                       "docs/assets/screenshots/rechnungen-dunkel.png"),
 }
 WIDTH, HEIGHT = 960, 600
 
