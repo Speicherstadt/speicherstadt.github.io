@@ -87,12 +87,12 @@
     var spire = [].filter.call(skyline.querySelectorAll('polygon'), function (p) { return points(p).length === 3; })[0];
     if (spire) {
       var top = points(spire).reduce(function (a, b) { return a[1] < b[1] ? a : b; });
-      var sx = top[0], sy = top[1] + 3, s = '';
+      var sx = top[0], sy = top[1] + 6, s = ''; // star stays below the tip, never above it
       for (var k = 0; k < 10; k++) {
-        var ang = -Math.PI / 2 + k * Math.PI / 5, rr = k % 2 ? 2.6 : 6.2;
+        var ang = -Math.PI / 2 + k * Math.PI / 5, rr = k % 2 ? 2.2 : 5.4;
         s += (sx + rr * Math.cos(ang)).toFixed(1) + ',' + (sy + rr * Math.sin(ang)).toFixed(1) + ' ';
       }
-      el('circle', { cx: sx, cy: sy, r: 10, 'class': 'star-glow' }, deco);
+      el('circle', { cx: sx, cy: sy, r: 7, 'class': 'star-glow' }, deco);
       el('polygon', { points: s.trim(), 'class': 'star' }, deco);
     }
     // a small Christmas tree on the flat roof of the warehouse to the right of the moon side

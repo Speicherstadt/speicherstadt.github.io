@@ -65,7 +65,7 @@ a { color: inherit; }
   position: relative; overflow: hidden; color: #f4efe4;
   background: linear-gradient(180deg, #0d1422 0%, var(--night) 55%, var(--night-2) 100%);
 }
-.hero-text { position: relative; z-index: 1; padding: 120px 20px 0; max-width: 1120px; margin: 0 auto; }
+.hero-text { position: relative; z-index: 1; padding: 120px 20px 44px; max-width: 1120px; margin: 0 auto; }
 .hero h1 {
   margin: 0; font-weight: 600; letter-spacing: -.01em;
   font-size: clamp(38px, 6.4vw, 72px); line-height: 1.04; max-width: 13em;
