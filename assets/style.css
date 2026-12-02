@@ -92,9 +92,10 @@ a { color: inherit; }
 .skyline .win.on { fill: var(--lamp); animation: glow 7s ease-in-out infinite; }
 .skyline .win.on:nth-of-type(3n) { animation-delay: -2.3s; }
 .skyline .win.on:nth-of-type(4n) { animation-delay: -4.1s; }
-.skyline .win.on.tv { fill: #a9c1ef; animation: tv 2.6s steps(1) infinite; }
+.skyline .win.on.tv { fill: #a9c1ef; animation: tv 6s ease-in-out infinite; }
 @keyframes glow { 0%, 100% { opacity: 1; } 50% { opacity: .78; } }
-@keyframes tv { 0% { opacity: .9; } 13% { opacity: .55; } 21% { opacity: 1; } 38% { opacity: .7; } 52% { opacity: .95; } 66% { opacity: .5; } 79% { opacity: .85; } 90% { opacity: .65; } }
+/* TV light: soft and slow like the other windows, only a little uneven */
+@keyframes tv { 0%, 100% { opacity: .95; } 30% { opacity: .82; } 55% { opacity: 1; } 80% { opacity: .86; } }
 
 /* Moon drifts slowly along a flat arc; its reflection follows on the water */
 .skyline .moon { animation: moon 150s ease-in-out infinite alternate; }
@@ -125,7 +126,7 @@ a { color: inherit; }
 .skyline .refl.on { opacity: 1; }
 .skyline .refl.tv { fill: #a9c1ef; }
 .skyline .refl .gl { animation: glow 7s ease-in-out infinite; }
-.skyline .refl.tv .gl { fill: url(#rgtv); animation: tv 2.6s steps(1) infinite; }
+.skyline .refl.tv .gl { fill: url(#rgtv); animation: tv 6s ease-in-out infinite; }
 .skyline .refl rect { transform-box: fill-box; transform-origin: center; animation: shimmer 3s ease-in-out infinite alternate; }
 .skyline .refl rect + rect { animation-duration: 2.3s; animation-direction: alternate-reverse; }
 .skyline .rip { transform-box: fill-box; animation: drift 11s ease-in-out infinite alternate; }
