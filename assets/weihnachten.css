@@ -1,0 +1,18 @@
+/* Christmas edition, only active while weihnachten.js sets .xmas on <html>.
+   Remove together with weihnachten.js. */
+.xmas .skyline .xmas-snow { fill: #e9eef6; }
+.xmas .dawn .xmas-snow { fill: #f6e4de; }
+.xmas .skyline .bulb { animation: twinkle 6s ease-in-out infinite; }
+.xmas .skyline .bulb.b0 { fill: #ffe3a3; }
+.xmas .skyline .bulb.b1 { fill: #f3c46a; }
+.xmas .skyline .bulb.b2 { fill: #ef8a6e; }
+.xmas .skyline .bulb.b3 { fill: #9fd3b0; }
+.xmas .skyline .xmas-lights { filter: drop-shadow(0 0 3px rgb(255 214 140 / 90%)); }
+.xmas .skyline .star { fill: #ffe6a6; }
+.xmas .skyline .star-glow { fill: #ffe6a6; opacity: .14; animation: twinkle 7s ease-in-out infinite; }
+/* calm like the windows: no blinking, just a slow breath */
+@keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+.xmas .xmas-fall { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) {
+  .xmas .skyline .bulb, .xmas .skyline .star-glow { animation: none !important; }
+}
