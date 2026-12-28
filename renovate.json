@@ -1,0 +1,7 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Gemeinsame Einstellungen aus firsttris/workflows. Hier läuft keine CI für Pull Requests, deshalb merged Renovate nichts selbst.",
+  "extends": ["github>firsttris/workflows//renovate/default.json5"],
+  "packageRules": [{ "matchPackageNames": ["*"], "automerge": false }],
+  "lockFileMaintenance": { "automerge": false }
+}
